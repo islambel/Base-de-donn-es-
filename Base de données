@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Base de Données Cliniques</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; }
+    header { background:#1e88e5; color:white; padding:20px; text-align:center; }
+    nav { background:white; padding:10px; display:flex; justify-content:center; gap:20px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    nav a { text-decoration:none; color:#1e88e5; font-weight:bold; }
+    .container { max-width:1000px; margin:30px auto; background:white; padding:20px; border-radius:10px; box-shadow:0 2px 10px rgba(0,0,0,0.1); }
+    h2 { color:#1e88e5; }
+    footer { margin-top:40px; padding:20px; background:#1e88e5; color:white; text-align:center; }
+    .card { padding:15px; border:1px solid #ddd; border-radius:8px; margin-bottom:15px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Projet : Base de Données Cliniques</h1>
+    <p>Faculté de Médecine — Mostaganem</p>
+  </header>  <nav>
+    <a href="#saisie">Saisie des cas</a>
+    <a href="#qualite">Contrôle Qualité</a>
+    <a href="#rapport">Rapports Mensuels</a>
+    <a href="#archive">Archive</a>
+  </nav>  <div class="container" id="saisie">
+    <h2>Saisie des cas cliniques</h2>
+    <div class="card">
+      <p>Formulaire pour ajouter un cas clinique dans la base de données :</p>
+      <button onclick="alert('Formulaire en construction...')">Ouvrir le formulaire</button>
+    </div>
+  </div>  <div class="container" id="qualite">
+    <h2>Contrôle Qualité</h2>
+    <div class="card">
+      <p>Vérification des données, correction, validation et suivi du statut des cas.</p>
+      <button onclick="alert('Section CQ en préparation...')">Accéder</button>
+    </div>
+  </div>  <div class="container" id="rapport">
+    <h2>Rapports Mensuels</h2>
+    <div class="card">
+      <p>Téléchargement et consultation des rapports mensuels validés.</p>
+      <button onclick="alert('Zone de téléchargement...')">Voir les rapports</button>
+    </div>
+  </div>  <div class="container" id="archive">
+    <h2>Archive des cas</h2>
+    <div class="card">
+      <p>Accès à la base consolidée, recherche des cas, filtres par service ou diagnostic.</p>
+      <button onclick="alert('Archive en développement...')">Ouvrir l’archive</button>
+    </div>
+  </div>  <footer>
+    Projet Base de Données Cliniques — LAMSSA’H © 2025
+  </footer>
+</body>
+</html>
